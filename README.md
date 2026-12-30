@@ -1,6 +1,6 @@
 I build fast, scalable web applications with **React**, **Next.js**, and **TypeScript**.
 
-🛠 Focused on frontend architecture, real-time A/V systems (**LiveKit**, **WebSocket**), and web-to-native integrations (**Android WebView** & JS Bridge).
+🛠 Focused on frontend architecture, real-time systems (**LiveKit**, **WebSocket**), and web-to-native integrations.
 
 Staying curious and passionate about design systems, performance, and building products that feel great to use.
 
